@@ -75,6 +75,18 @@ const tools = [
     highlights: ["营销文案", "品牌语调", "团队协作", "模板丰富"],
   },
   {
+    id: "sofia",
+    name: "Sofia",
+    description: "商家通过 WhatsApp 发送照片，编辑社交文案并安排发布。",
+    category: "writing",
+    tags: ["免费+付费"],
+    icon: "📱",
+    color: "#F59E0B",
+    url: "https://www.sofia-post.com/en",
+    pricing: "免费+付费",
+    highlights: ["照片配文", "多平台文案", "定时发布"],
+  },
+  {
     id: "notion-ai",
     name: "Notion AI",
     description: "集成在Notion笔记中的AI写作助手，支持摘要、翻译、润色等功能。",
