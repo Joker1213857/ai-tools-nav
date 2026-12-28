@@ -174,6 +174,7 @@ const tools = [
   },
 
   // ===== 视频创作 =====
+  {"id": "lobbyclip", "name": "LobbyClip", "description": "Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; limited Google-sign-in trial has time-window, capacity and availability conditions.", "category": "video", "tags": ["Paid", "Photo-to-video"], "icon": "LC", "color": "#7C3AED", "url": "https://www.lobbyclip.com/", "pricing": "Paid credits from $4.99", "highlights": ["Two-photo duo videos", "1-15 second MP4", "480p / 720p", "No subscription"]},
   {
     id: "runway",
     name: "Runway",
